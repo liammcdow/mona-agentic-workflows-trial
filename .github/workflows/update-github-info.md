@@ -7,6 +7,7 @@ on:
     - cron: '17 9 * * *'
 permissions:
   contents: read
+  copilot-requests: write
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
