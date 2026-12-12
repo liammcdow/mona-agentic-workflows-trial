@@ -7,7 +7,7 @@ on:
     - cron: '17 9 * * *'
 permissions:
   contents: read
-  copilot-requests: write
+  copilot-requests: none
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
@@ -22,6 +22,7 @@ network:
     - github.blog
 engine:
   id: copilot
+model-routing: false
 ---
 
 # Update the GitHub Info page
